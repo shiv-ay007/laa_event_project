@@ -24,7 +24,7 @@ import new1_1Img from "../../assets/images/new1-1.jpeg";
 import new1_2Img from "../../assets/images/new22.webp";
 import new1_3Img from "../../assets/images/new1-3.jpeg";
 import new1_4Img from "../../assets/images/new1-4.jpeg";
-import new1_5Img from "../../assets/images/new1-5.jpeg";
+import new1_5Img from "../../assets/images/new-23.webp";
 import new1_6Img from "../../assets/images/new1-6.jpeg";
 import new1_7Img from "../../assets/images/new21.webp";
 import new1_8Img from "../../assets/images/new1-8.jpeg";
@@ -74,12 +74,13 @@ function AnimatedCounter({ end, duration = 2000, suffix = "+" }) {
   );
 }
 
-// 10 News Articles Data 
+// 20 News Articles Data 
 const newsArticles = [
   {
-    id: 11,
-    num: "11",
+    id: 1,
+    num: "01",
     img: new1_1Img,
+    channelName: "Home News",
     publication: "LAF 3.0 Media Release",
     edition: "Curtain Raiser Special",
     headline: "लखनऊ आर्किटेक्ट्स एसोसिएशन ने LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण किया, आधिकारिक वेबसाइट लॉन्च",
@@ -89,22 +90,24 @@ const newsArticles = [
     accentColor: "#E11D48",
   },
   {
-    id: 12,
-    num: "12",
+    id: 2,
+    num: "02",
     img: new1_2Img,
-    publication: "Navbharat Times",
-    edition: "NBT Lucknow Report",
-    headline: "एक्सप्रेस-वे विजन पर होगा मंथन",
-    tag: "Vision 2047 Conclave",
-    quote: "22 से 24 जनवरी 2027 तक इकाना इंटरनेशनल स्टेडियम में 'एक्सप्रेसवे प्रदेश, विजन 2047: भविष्य की संरचना' थीम पर कार्यक्रम का आयोजन।",
+    channelName: "The Lucknow Tribune",
+    publication: "The Pioneer",
+    edition: "Lucknow Special Edition",
+    headline: "Jaipuria Institute of Management Concludes Ojas'26 with fanfare",
+    tag: "Cultural & Education",
+    quote: "Jaipuria Institute of Management, Lucknow, concluded its two-day annual cultural fest, Ojas'26, themed Multiverse - Beyond Reality.",
     bgColor: "#F0F7FF",
     accentColor: "#2563EB",
   },
   {
-    id: 13,
-    num: "13",
+    id: 3,
+    num: "03",
     img: new1_3Img,
-    publication: "Special Feature Broadsheet",
+    channelName: "HT City",
+    publication: "The Pioneer",
     edition: "Festival Special Edition",
     headline: "Lucknow Architects Association Unveils LAF 3.0 Festival Layout",
     tag: "Grand Launch",
@@ -113,10 +116,11 @@ const newsArticles = [
     accentColor: "#D97706",
   },
   {
-    id: 14,
-    num: "14",
+    id: 4,
+    num: "04",
     img: new1_4Img,
-    publication: "Architecture & Design Desk",
+    channelName: "LAF Media Bureau",
+    publication: "LAF Media Bureau",
     edition: "Curtain Raiser Bulletin",
     headline: "LAF 3.0 आयोजन स्थल व वेबसाइट अनावरण",
     tag: "Curtain Raiser",
@@ -125,21 +129,23 @@ const newsArticles = [
     accentColor: "#059669",
   },
   {
-    id: 15,
-    num: "15",
+    id: 5,
+    num: "05",
     img: new1_5Img,
-    publication: "Press Conference Bulletin",
-    edition: "Executive Media Release",
-    headline: "LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण",
-    tag: "Curtain Raiser",
-    quote: "लखनऊ आर्किटेक्ट्स एसोसिएशन के भव्य कर्टेन रेजर कार्यक्रम में प्रमुख वास्तुविदों व विशेषज्ञों ने भाग लिया।",
+    channelName: "Navbharat Times",
+    publication: "Navbharat Times",
+    edition: "NBT Lucknow Report",
+    headline: "एक्सप्रेस-वे विजन पर होगा मंथन",
+    tag: "Vision 2047 Conclave",
+    quote: "22 से 24 जनवरी 2027 तक इकाना इंटरनेशनल स्टेडियम में 'एक्सप्रेसवे प्रदेश, विजन 2047: भविष्य की संरचना' थीम पर कार्यक्रम का आयोजन।",
     bgColor: "#FAF3FD",
     accentColor: "#9333EA",
   },
   {
-    id: 16,
-    num: "16",
+    id: 6,
+    num: "06",
     img: new1_6Img,
+    channelName: "Garg Times",
     publication: "Garg Times",
     edition: "Lucknow Edition",
     headline: "लखनऊ आर्किटेक्चर फेस्टिवल LAF 3.0 की घोषणा, 22 जनवरी से इकाना स्टेडियम में होगा आयोजन",
@@ -149,21 +155,23 @@ const newsArticles = [
     accentColor: "#EA580C",
   },
   {
-    id: 17,
-    num: "17",
+    id: 7,
+    num: "07",
     img: new1_7Img,
-    publication: "Media Coverage",
-    edition: "Lucknow Bureau",
-    headline: "आर्किटेक्चर फेस्टिवल से विरासत को मिलेगा मंच",
-    tag: "Heritage & Future",
-    quote: "लखनऊ आर्किटेक्ट्स एसोसिएशन के अध्यक्ष आर्किटेक्ट रेपूंजय पटेल ने जानकारी दी कि महोत्सव विरासत और आधुनिक तकनीक के बीच संतुलन स्थापित करेगा।",
+    channelName: "The Lucknow Tribune",
+    publication: "The Pioneer",
+    edition: "Lucknow Sports & Turf",
+    headline: "Eliminator, Lemon Drop Win President Cup Night Races",
+    tag: "City Coverage",
+    quote: "Eliminator and Lemon Drop emerged victorious in the two races held during the President Cup at Lucknow Race & Turf Club.",
     bgColor: "#FDF0F5",
     accentColor: "#DB2777",
   },
   {
-    id: 18,
-    num: "18",
+    id: 8,
+    num: "08",
     img: new1_8Img,
+    channelName: "Pranam Hindustan",
     publication: "Pranam Hindustan",
     edition: "Archana Trivedi Dispatch",
     headline: "LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण, आधिकारिक वेबसाइट लॉन्च",
@@ -173,10 +181,11 @@ const newsArticles = [
     accentColor: "#16A34A",
   },
   {
-    id: 19,
-    num: "19",
+    id: 9,
+    num: "09",
     img: new1_9Img,
-    publication: "Lucknow News Bureau",
+    channelName: "Lucknow News",
+    publication: "The Pioneer",
     edition: "State Correspondent",
     headline: "Lucknow Architects Association Unveils LAF 3.0 Festival Layout",
     tag: "Statewide Press",
@@ -185,9 +194,10 @@ const newsArticles = [
     accentColor: "#CA8A04",
   },
   {
-    id: 20,
-    num: "20",
+    id: 10,
+    num: "10",
     img: new1_10Img,
+    channelName: "Dainik Bhaskar",
     publication: "Dainik Darpan Rajmarg",
     edition: "Lucknow Special",
     headline: "लखनऊ आर्किटेक्चर फेस्टिवल की रूपरेखा का अनावरण, वेबसाइट लॉन्च",
@@ -198,9 +208,10 @@ const newsArticles = [
   },
 
   {
-    id: 1,
-    num: "01",
+    id: 11,
+    num: "11",
     img: news1Img,
+    channelName: "Amar Ujala",
     publication: "Amar Ujala",
     edition: "Lucknow City Edition",
     headline: "ऑटोमेशन प्लान से अब घर बन रहे स्मार्ट",
@@ -210,21 +221,23 @@ const newsArticles = [
     accentColor: "#E11D48",
   },
   {
-    id: 6,
-    num: "02",
+    id: 12,
+    num: "12",
     img: news6Img,
-    publication: "Official Media Bureau",
-    edition: "Ekana Stadium Press Lounge",
-    headline: "LAF 2.0 Official Press Conference & Media Launch",
+    channelName: "Navbharat Times",
+    publication: "Navbharat Times",
+    edition: "NBT Lucknow City",
+    headline: "सीपेज से घर की सुंदरता न होगी कम • नई तकनीक",
     tag: "National Media Meet",
-    quote: "Lucknow Architects Association leadership and conveners addressing accredited national print, electronic, and digital press delegates at the grand curtain-raiser of Lucknow Architecture Festival 2.0.",
+    quote: "इकाना स्टेडियम परिसर में चल रहे तीन दिवसीय वास्तुकला महोत्सव का समापन। एनबीटी संवाददाता की विस्तृत समीक्षा।",
     bgColor: "#F0F7FF",
     accentColor: "#2563EB",
   },
   {
-    id: 2,
-    num: "03",
+    id: 13,
+    num: "13",
     img: news2Img,
+    channelName: "Rashtriya Sahara",
     publication: "Rashtriya Sahara",
     edition: "Apna Shehar Edition",
     headline: "सपनों का महल बनाने पर वास्तुविदों का मंथन",
@@ -234,9 +247,10 @@ const newsArticles = [
     accentColor: "#D97706",
   },
   {
-    id: 3,
-    num: "04",
+    id: 14,
+    num: "14",
     img: news3Img,
+    channelName: "Amar Ujala",
     publication: "Amar Ujala",
     edition: "Special Festival Edition",
     headline: "रसोई में होगा सेंसर, हाथ घुमाते खुलेंगी रैक",
@@ -246,10 +260,11 @@ const newsArticles = [
     accentColor: "#059669",
   },
   {
-    id: 4,
-    num: "05",
+    id: 15,
+    num: "15",
     img: news4Img,
-    publication: "Samvad News Agency",
+    channelName: "Amar Ujala",
+    publication: "Amar Ujala",
     edition: "Statewide Dispatch",
     headline: "रोजगार दिलाने में आर्किटेक्ट्स की भूमिका अहम",
     tag: "Youth & Employment",
@@ -258,9 +273,10 @@ const newsArticles = [
     accentColor: "#9333EA",
   },
   {
-    id: 5,
-    num: "06",
+    id: 16,
+    num: "16",
     img: news5Img,
+    channelName: "Dainik Jagran",
     publication: "Dainik Jagran",
     edition: "Jagran City Special",
     headline: "इकाना स्टेडियम में आयोजित आर्किभाव में उमड़ी भीड़",
@@ -270,10 +286,11 @@ const newsArticles = [
     accentColor: "#EA580C",
   },
   {
-    id: 8,
-    num: "07",
+    id: 17,
+    num: "17",
     img: news8Img,
-    publication: "Television Broadcast",
+    channelName: "6 News / Digital Media",
+    publication: "6 News / Digital Media",
     edition: "Live News Bulletin",
     headline: "वास्तुकला महोत्सव का आयोजन: विशेष ग्राउंड रिपोर्ट",
     tag: "TV & Digital Broadcast",
@@ -282,9 +299,10 @@ const newsArticles = [
     accentColor: "#DB2777",
   },
   {
-    id: 7,
-    num: "08",
+    id: 18,
+    num: "18",
     img: news7Img,
+    channelName: "Dainik Jagran",
     publication: "Dainik Jagran",
     edition: "City Broadsheet",
     headline: "आर्किभाव एलएएफ 2022 का तीन दिवसीय सम्मेलन संपन्न",
@@ -294,30 +312,31 @@ const newsArticles = [
     accentColor: "#16A34A",
   },
   {
-    id: 9,
-    num: "09",
+    id: 19,
+    num: "19",
     img: news9Img,
-    publication: "Navbharat Times",
+    channelName: "Amar Ujala",
+    publication: "Amar Ujala",
     edition: "NBT Lucknow City",
-    headline: "सीपेज से घर की सुंदरता न होगी कम • नई तकनीक",
+    headline: "आर्किटेक्ट को गैर प्रशिक्षणार्थियों से करनी पड़ रही प्रतिस्पर्धा",
     tag: "Smart City & Materials",
     quote: "आधुनिक तकनीकों से होगा स्थायी समाधान; नए निर्माण तकनीकों, वॉटरप्रूफिंग, और हरित भवनों पर विशेष चर्चा के साथ छोटे शहरों में आर्किटेक्चरल प्रभाव का विस्तार।",
     bgColor: "#FFF9E6",
     accentColor: "#CA8A04",
   },
   {
-    id: 10,
-    num: "10",
+    id: 20,
+    num: "20",
     img: news10Img,
-    publication: "Amar Ujala",
+    channelName: "Dainik Jagran",
+    publication: "Dainik Jagran",
     edition: "Double-Spread Special",
-    headline: "आर्किटेक्ट को गैर प्रशिक्षणार्थियों से करनी पड़ रही प्रतिस्पर्धा",
+    headline: "आर्किभाव एलएएफ 2022 का तीन दिवसीय सम्मेलन",
     tag: "Professional Standards",
     quote: "शहर के सुनियोजित विकास और सुरक्षा मानकों के लिए योग्य व पंजीकृत आर्किटेक्ट्स का होना अनिवार्य। लखनऊ में आर्किटेक्ट एसोसिएशन के महाधिवेशन की संपूर्ण विस्तृत समीक्षा।",
     bgColor: "#F5F0FF",
     accentColor: "#7C3AED",
   },
-  
 ];
 
 export default function LafInMediaSection() {
@@ -514,26 +533,33 @@ export default function LafInMediaSection() {
                 key={article.id}
                 data-news-slide
                 onClick={() => !isDraggingRef.current && setSelectedIndex(index)}
-                className="w-[85vw] sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] h-auto shrink-0 snap-start rounded-3xl p-2 sm:p-3 bg-white border border-[#E7E2DA] shadow-[0_12px_40px_rgba(0,0,0,0.05)] hover:border-[#D8232A] hover:shadow-[0_16px_45px_rgba(216,35,42,0.12)] transition-all duration-300 relative overflow-hidden flex cursor-pointer group"
+                className="w-[85vw] sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-start rounded-3xl p-2.5 sm:p-3.5 bg-white border border-[#E7E2DA] shadow-[0_12px_40px_rgba(0,0,0,0.05)] hover:border-[#D8232A] hover:shadow-[0_16px_45px_rgba(216,35,42,0.12)] transition-all duration-300 relative overflow-hidden flex flex-col justify-between cursor-pointer group"
               >
-                {/* Inner container reduced padding to fit image nicely */}
-                <div className="w-full rounded-2xl overflow-hidden bg-white flex items-center justify-center">
+                {/* Image Container with Eye Icon on Hover (Zero Blur - 100% Sharp & Readable) */}
+                <div className="relative w-full rounded-2xl overflow-hidden bg-white flex items-center justify-center flex-1">
                   <img
                     src={article.img}
-                    alt="LAF In Media News Clipping"
+                    alt={article.channelName || "LAF In Media News Clipping"}
                     loading="lazy"
                     className="w-full h-auto object-contain rounded-xl transition-transform duration-500 group-hover:scale-[1.02]"
                   />
+
+                  {/* Hover overlay hint - ZERO BLUR, text stays perfectly sharp & clear */}
+                  <div 
+                    className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+                  >
+                    <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-white text-[#D8232A] shadow-xl flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 border border-white/90">
+                      <Eye className="w-5 h-5 stroke-[2.2]" />
+                    </div>
+                  </div>
                 </div>
 
-                {/* Hover overlay hint - ONLY ICON with minimal/reduced blur */}
-                <div 
-                  className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center pointer-events-none"
-                  style={{ backdropFilter: "blur(0.8px)", WebkitBackdropFilter: "blur(0.8px)" }}
-                >
-                  <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-white text-[#D8232A] shadow-xl flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-300 border border-white/90">
-                    <Eye className="w-5 h-5 stroke-[2.2]" />
-                  </div>
+                {/* Channel / Newspaper Name - Bold, Centered, Dark Typography with Small Red Underline */}
+                <div className="w-full pt-3 pb-1 flex flex-col items-center justify-center text-center">
+                  <span className="font-sans font-bold text-base sm:text-lg text-neutral-900 tracking-tight leading-snug">
+                    {article.channelName}
+                  </span>
+                  <div className="w-8 h-[2px] bg-[#D8232A] rounded-full mt-1.5 transition-all duration-300 group-hover:w-12" />
                 </div>
               </div>
             );
@@ -659,7 +685,7 @@ export default function LafInMediaSection() {
               {/* Caption and Meta */}
               <div className="w-full mt-4 flex items-center justify-between text-neutral-700 text-xs font-mono px-2">
                 <span className="font-bold uppercase tracking-wider bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-[#E6DFD3] shadow-xs text-[#D8232A]">
-                  {newsArticles[selectedIndex].publication} • {newsArticles[selectedIndex].edition}
+                  {newsArticles[selectedIndex].channelName || newsArticles[selectedIndex].publication} • {newsArticles[selectedIndex].edition}
                 </span>
                 <span className="bg-white/90 backdrop-blur-md border border-[#E6DFD3] px-3.5 py-1.5 rounded-xl text-neutral-800 font-bold shadow-xs">
                   {selectedIndex + 1} of {newsArticles.length}
