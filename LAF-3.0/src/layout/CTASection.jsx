@@ -9,7 +9,7 @@ import {
   UsersRound,
 } from "lucide-react";
 
-import highlightBg from "../assets/images/h-bg.png";
+import highlightBg from "../assets/images/h-bg.webp";
 
 const CTASection = () => {
   return (

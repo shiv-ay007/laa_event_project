@@ -30,7 +30,7 @@ import curArvind from "../assets/LAF/CURATORS/Ar. Arvind Yadav.webp";
 
 import jcFaraz from "../assets/LAF/JOINT COORDINATOR/Ar. Faraz Usmani.webp";
 import jcAlok from "../assets/LAF/JOINT COORDINATOR/Ar. Alok Kumar.webp";
-import jcVishal from "../assets/LAF/JOINT COORDINATOR/Ar. Vishal-Jain.png";
+import jcVishal from "../assets/LAF/JOINT COORDINATOR/Ar. Vishal-Jain.webp";
 import jcLayak from "../assets/LAF/JOINT COORDINATOR/Ar.Layak Singh.webp";
 import jcPragya from "../assets/LAF/JOINT COORDINATOR/Ar Pragya Singh.webp";
 import jcChhaya from "../assets/LAF/JOINT COORDINATOR/Ar. Chhaya Shukla.webp";

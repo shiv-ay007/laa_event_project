@@ -23,7 +23,9 @@ const allowedOrigins = [
   "https://laf-event-dzbp.onrender.com",
   "https://lucknowarchitecturefestival.in/",
   "http://lucknowarchitecturefestival.in/",
-  "https://laf-admin-pannel.onrender.com/"
+  "https://laf-admin-pannel.onrender.com/",
+  "https://admin.lucknowarchitecturefestival.in/",
+  "http://admin.lucknowarchitecturefestival.in/"
 ];
 
 // CORS Configuration

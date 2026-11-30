@@ -6,7 +6,7 @@ import laf2022 from "../../assets/images/laf1_logo.webp";
 import laf2025 from "../../assets/images/laf2_logo.webp";
 import laf2027 from "../../assets/images/logo.webp"; // LAF 3.0 Logo
 
-import bgHist from "../../assets/images/bg-hist.png";
+import bgHist from "../../assets/images/bg-hist.webp";
 
 const editions = [
   {

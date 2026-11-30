@@ -23,13 +23,13 @@ import educationImg from "../../assets/images/laf3.0-12.webp";
 import cultureImg from "../../assets/images/laf3.0-13.webp";
 
 // --- HIGHLIGHT IMAGES ---
-import highlight1 from "../../assets/images/card1.png";
-import highlight2 from "../../assets/images/card2.png";
-import highlight3 from "../../assets/images/card3.png";
-import highlight4 from "../../assets/images/card4.png";
+import highlight1 from "../../assets/images/card1.webp";
+import highlight2 from "../../assets/images/card2.webp";
+import highlight3 from "../../assets/images/card3.webp";
+import highlight4 from "../../assets/images/card4.webp";
 
 // --- NEW ABOUT SECTION IMAGES ---
-import aboutRightImage from "../../assets/images/Vibrant Indian Heritage Street Collage.png"; 
+import aboutRightImage from "../../assets/images/lucknow-about.webp"; 
 
 const AboutSection = () => {
   // Unified architectural branding (Brand Red #D8232A)

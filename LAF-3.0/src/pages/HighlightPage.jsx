@@ -45,7 +45,7 @@ import marketersImg from "../assets/images/01_marketers_platform.webp";
 import architectsMeetImg from "../assets/images/02_architects_meet.webp";
 import highlightMainImg from "../assets/images/heighlight.webp";
 import highlight2Img from "../assets/images/heighlight-2.webp";
-import highlightBg from "../assets/images/h-bg.png";
+import highlightBg from "../assets/images/h-bg.webp";
 
 const HighlightPage = () => {
   const navigate = useNavigate();

@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
-import secAboutImg from "../../assets/images/sec-about.PNG";
+import secAboutImg from "../../assets/images/sec-about.webp";
 import lafLogo from "../../assets/images/logo.webp";
 
 // High-resolution official history logos

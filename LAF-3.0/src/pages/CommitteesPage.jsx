@@ -21,19 +21,19 @@ import {
 } from "lucide-react";
 
 // Images imports for Committees
-import con1Img from "../assets/images/co-3.png";
+import con1Img from "../assets/images/co-3.webp";
 import con2Img from "../assets/images/conveners-2.webp";
 import con3Img from "../assets/images/conveners-3.webp";
 
 import cc1Img from "../assets/images/cc-1.webp";
-import cc3Img from "../assets/images/co-10.png";
+import cc3Img from "../assets/images/co-10.webp";
 import cc4Img from "../assets/images/cc-4.webp";
 import cc5Img from "../assets/images/cc-5.webp";
 import cc6Img from "../assets/images/cc-6.webp";
 
 import jc3Img from "../assets/images/am2-1.webp";
 import jc7Img from "../assets/images/am4-1.webp";
-import jc9Img from "../assets/images/co-9.png";
+import jc9Img from "../assets/images/co-9.webp";
 import jc10Img from "../assets/images/am5-2.webp";
 import jc11Img from "../assets/images/am6-1.webp";
 import jc12Img from "../assets/images/committee1.webp";

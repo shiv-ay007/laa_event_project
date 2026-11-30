@@ -23,7 +23,18 @@ import yacaPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/Ar. Vishal Mat
 import fsaiPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/dilip dutt.webp";
 import itpiPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/Tpr. Anup Kumar Srivastava.webp";
 
-const organizations = [
+const row1Organizations = [
+  {
+    id: "07",
+    badge: "ITPI",
+    title: "INSTITUTE OF TOWN PLANNERS, INDIA",
+    logo: itpiLogo,
+    personImg: itpiPerson,
+    person: "Tpr. Anup Kumar Srivastava",
+    fullName: "Tpr. Anup Kumar Srivastava",
+    role: "President",
+  },
+  
   {
     id: "01",
     badge: "IUDI",
@@ -33,8 +44,8 @@ const organizations = [
     person: "Ar. Rajatkant",
     fullName: "Ar. Rajat Kant Mittal",
     role: "Chairperson",
-    
   },
+  
   {
     id: "02",
     badge: "IPA",
@@ -44,18 +55,6 @@ const organizations = [
     person: "Ar. Devesh Mani Tripathi",
     fullName: "Ar. Devesh Mani Tripathi",
     role: "General Secretary",
-    
-  },
-  {
-    id: "03",
-    badge: "IIA",
-    title: "THE INDIAN INSTITUTE OF ARCHITECTS",
-    logo: iiaLogo,
-    personImg: iiaPerson,
-    person: "Ar. Sandeep Saraswat",
-    fullName: "Ar. Sandeep Saraswat",
-    role: "Chairman",
-    
   },
   {
     id: "04",
@@ -66,7 +65,19 @@ const organizations = [
     person: "Ar. Aviral Agrawal",
     fullName: "Ar. Aviral Agrawal",
     role: "Chairman",
-    
+  },
+];
+
+const row2Organizations = [
+  {
+    id: "03",
+    badge: "IIA",
+    title: "THE INDIAN INSTITUTE OF ARCHITECTS",
+    logo: iiaLogo,
+    personImg: iiaPerson,
+    person: "Ar. Sandeep Saraswat",
+    fullName: "Ar. Sandeep Saraswat",
+    role: "Chairman",
   },
   {
     id: "05",
@@ -77,7 +88,6 @@ const organizations = [
     person: "Ar. Vishal Mathur",
     fullName: "Ar. Vishal Mathur",
     role: "President",
-    
   },
   {
     id: "06",
@@ -85,23 +95,13 @@ const organizations = [
     title: "FIRE & SECURITY ASSOCIATION OF INDIA",
     logo: fsaiLogo,
     personImg: fsaiPerson,
-    person: "Lalit Dutt",
-    fullName: "Lalit Dutt",
+    person: "Mr. Puneet Jiswal",
+    fullName: "Mr. Puneet Jiswal",
     role: "Fire & Security Association of India",
-    
-  },
-  {
-    id: "07",
-    badge: "ITPI",
-    title: "INSTITUTE OF TOWN PLANNERS, INDIA",
-    logo: itpiLogo,
-    personImg: itpiPerson,
-    person: "Tpr. Anup Kumar Srivastava",
-    fullName: "Tpr. Anup Kumar Srivastava",
-    role: "President",
-    
   },
 ];
+
+const organizations = [...row1Organizations, ...row2Organizations];
 
 const containerVariants = {
   hidden: {},
@@ -166,30 +166,33 @@ export default function SupportingOrganizationsSection() {
         </div>
 
         {/* =====================================================
-            COMBINED ITEMS GRID (7 ITEMS - THIN RED BOXES)
+            COMBINED ITEMS GRID (2 ROWS: 4 IN ROW 1, 3 IN ROW 2)
         ====================================================== */}
         <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-40px" }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6"
+          className="space-y-4 sm:space-y-5 lg:space-y-6"
         >
-          {organizations.map((item, index) => {
-            const isLast = index === organizations.length - 1;
-            return (
+          {/* Row 1: 4 Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
+            {row1Organizations.map((item) => (
+              <OrgCard key={item.id} item={item} />
+            ))}
+          </div>
+
+          {/* Row 2: 3 Cards Centered */}
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-5 lg:gap-6">
+            {row2Organizations.map((item) => (
               <div
                 key={item.id}
-                className={
-                  isLast
-                    ? "md:col-span-2 md:w-full md:max-w-[420px] md:mx-auto lg:col-span-1 lg:col-start-2 lg:max-w-none"
-                    : ""
-                }
+                className="w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(25%-1.125rem)] flex flex-col"
               >
                 <OrgCard item={item} />
               </div>
-            );
-          })}
+            ))}
+          </div>
         </motion.div>
 
         {/* =====================================================
@@ -214,16 +217,16 @@ function OrgCard({ item }) {
   return (
     <motion.div
       variants={cardVariants}
-      className="group relative flex flex-col justify-center rounded-2xl border border-[#D8232A] bg-white p-4 sm:p-5 shadow-xs hover:shadow-[0_8px_24px_rgba(216,35,42,0.12)] transition-all duration-300 h-full"
+      className="group relative flex flex-col justify-center rounded-2xl border border-[#D8232A] bg-white p-3 sm:p-4 lg:p-3 xl:p-4 shadow-xs hover:shadow-[0_8px_24px_rgba(216,35,42,0.12)] transition-all duration-300 h-full"
     >
       {/* Main Body: Clean Logo (Left) + Red Curved Arch Portrait (Right) */}
-      <div className="grid grid-cols-2 gap-3 sm:gap-4 items-center w-full my-auto">
+      <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:gap-2 xl:gap-3 items-center w-full my-auto">
         {/* Left: Clean Logo */}
         <div className="flex items-center justify-center p-1 sm:p-2 h-24 sm:h-28">
           <img
             src={item.logo}
             alt={item.badge}
-            className="max-h-[70px] sm:max-h-[82px] w-auto max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+            className="max-h-[60px] sm:max-h-[75px] lg:max-h-[62px] xl:max-h-[75px] w-auto max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
             loading="lazy"
           />
         </div>
@@ -231,7 +234,7 @@ function OrgCard({ item }) {
         {/* Right: Red Curved Arch Portrait + Representative Details */}
         <div className="flex flex-col items-center text-center">
           {/* Red Curved Arch Frame (Matching Curators Height & Proportion) */}
-          <div className="relative w-28 h-32 sm:w-32 sm:h-36 rounded-t-full border-2 border-[#D8232A] bg-white overflow-hidden flex items-end justify-center shadow-xs group-hover:shadow-[0_8px_24px_rgba(216,35,42,0.18)] transition-all duration-300 shrink-0">
+          <div className="relative w-24 h-28 sm:w-28 sm:h-32 lg:w-22 lg:h-26 xl:w-26 xl:h-30 rounded-t-full border-2 border-[#D8232A] bg-white overflow-hidden flex items-end justify-center shadow-xs group-hover:shadow-[0_8px_24px_rgba(216,35,42,0.18)] transition-all duration-300 shrink-0">
             <img
               src={item.personImg}
               alt={item.person}

@@ -8,16 +8,16 @@ import {
 } from "lucide-react";
 
 // Import all 10 news clipping images
-import news1Img from "../../assets/images/news1.png";
-import news2Img from "../../assets/images/news2.png";
-import news3Img from "../../assets/images/news3.png";
-import news4Img from "../../assets/images/news4.png";
-import news5Img from "../../assets/images/news5.png";
-import news6Img from "../../assets/images/neww.jpeg";
-import news7Img from "../../assets/images/news7.png";
-import news8Img from "../../assets/images/news8.png";
-import news9Img from "../../assets/images/news9.png";
-import news10Img from "../../assets/images/news10.png";
+import news1Img from "../../assets/images/news1.webp";
+import news2Img from "../../assets/images/news2.webp";
+import news3Img from "../../assets/images/news3.webp";
+import news4Img from "../../assets/images/news4.webp";
+import news5Img from "../../assets/images/news5.webp";
+import news6Img from "../../assets/images/news9.webp";
+import news7Img from "../../assets/images/news7.webp";
+import news8Img from "../../assets/images/news8.webp";
+import news9Img from "../../assets/images/news11.webp";
+import news10Img from "../../assets/images/new12.webp";
 
 /* =========================================================
    ANIMATED COUNTER COMPONENT (Counts 0 to Target on Scroll)

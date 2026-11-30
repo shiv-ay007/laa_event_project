@@ -13,9 +13,9 @@ import {
   Home
 } from 'lucide-react';
 
-import laaLogo from '../assets/images/download.png';
+import laaLogo from '../assets/images/download.webp';
 import LAFLogo from '../assets/images/logo.webp';
-import taskLogo from '../assets/images/TASK LOGO BIG PNG.png';
+import taskLogo from '../assets/images/TASK LOGO BIG PNG.webp';
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -84,6 +84,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', href: '/', isHome: true },
+    { name: 'About', href: '/about' },
     { name: 'Highlights', href: '/highlights' },
     { name: 'Agenda', href: '/agenda' },
     { name: 'Participate', href: '/participate' },
@@ -112,7 +113,6 @@ const Navbar = () => {
       ]
     },
     { name: 'Gallery', href: '/gallery' },
-    { name: 'About', href: '/about' },
     { name: 'Committees', href: '/committees' },
     { name: 'Location', href: '/location' }
   ];
