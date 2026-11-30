@@ -63,7 +63,7 @@ import highlight2 from "../assets/images/heighlight-2.webp";
 import highlight3 from "../assets/images/heighlight-3.webp";
 import highlight4 from "../assets/images/heighlight-4.webp";
 import highlight5 from "../assets/images/heighlight-5.webp";
-import image6 from "../assets/images/image-6.webp";
+import image6 from "../assets/images/heighlight-3.webp";
 import lucknowImg from "../assets/images/lucknow-img.webp";
 
 const galleryData = [
