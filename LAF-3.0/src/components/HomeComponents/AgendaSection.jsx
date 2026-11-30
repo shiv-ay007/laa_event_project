@@ -5,7 +5,7 @@ import { Clock3, MapPin, Download } from "lucide-react";
 import LAFLogo from "../../assets/images/logo.webp";
 
 // PDFs 
-import brochurePdf from "../../assets/lafpdf/lafbroucher.pdf";
+import brochurePdf from "../../assets/lafpdf/laf-(1).pdf";
 import layoutPdf from "../../assets/lafpdf/layout.pdf";
 
 const agendaDays = [
@@ -28,7 +28,7 @@ const agendaDays = [
     dayNumber: "02",
     label: "DAY 2",
     events: [
-      { time: "6:30 - 10:00", title: "Film Screening", dotColor: "#D8232A" },
+      { time: "10:00", title: "Film Screening", dotColor: "#D8232A" },
       { time: "10:00 - 11:00", title: "Delegates Visit to Exhibition Pavilion", dotColor: "#D8232A" },
       { time: "11:00 - 11:30", title: "Technical Session 1:", subtitle: "Energy Efficiency in Green Buildings", dotColor: "#D8232A" },
       { time: "11:30 - 12:30", title: "Technical Session 2:", subtitle: "The 15-Minute City", dotColor: "#D8232A" },

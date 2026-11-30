@@ -19,6 +19,18 @@ import news8Img from "../../assets/images/news8.webp";
 import news9Img from "../../assets/images/news11.webp";
 import news10Img from "../../assets/images/new12.webp";
 
+// Import additional news clipping images (new1-1 to new1-10)
+import new1_1Img from "../../assets/images/new1-1.jpeg";
+import new1_2Img from "../../assets/images/new22.webp";
+import new1_3Img from "../../assets/images/new1-3.jpeg";
+import new1_4Img from "../../assets/images/new1-4.jpeg";
+import new1_5Img from "../../assets/images/new1-5.jpeg";
+import new1_6Img from "../../assets/images/new1-6.jpeg";
+import new1_7Img from "../../assets/images/new21.webp";
+import new1_8Img from "../../assets/images/new1-8.jpeg";
+import new1_9Img from "../../assets/images/new1-9.jpeg";
+import new1_10Img from "../../assets/images/new1-10.jpeg";
+
 /* =========================================================
    ANIMATED COUNTER COMPONENT (Counts 0 to Target on Scroll)
 ========================================================= */
@@ -64,6 +76,127 @@ function AnimatedCounter({ end, duration = 2000, suffix = "+" }) {
 
 // 10 News Articles Data 
 const newsArticles = [
+  {
+    id: 11,
+    num: "11",
+    img: new1_1Img,
+    publication: "LAF 3.0 Media Release",
+    edition: "Curtain Raiser Special",
+    headline: "लखनऊ आर्किटेक्ट्स एसोसिएशन ने LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण किया, आधिकारिक वेबसाइट लॉन्च",
+    tag: "Official Curtain Raiser",
+    quote: "लखनऊ आर्किटेक्ट्स एसोसिएशन (LAA) ने इकाना इंटरनेशनल स्टेडियम में आयोजित होने वाले LAF 3.0 के आयोजन स्थल की रूपरेखा व आधिकारिक वेबसाइट का भव्य अनावरण किया।",
+    bgColor: "#FFF1F4",
+    accentColor: "#E11D48",
+  },
+  {
+    id: 12,
+    num: "12",
+    img: new1_2Img,
+    publication: "Navbharat Times",
+    edition: "NBT Lucknow Report",
+    headline: "एक्सप्रेस-वे विजन पर होगा मंथन",
+    tag: "Vision 2047 Conclave",
+    quote: "22 से 24 जनवरी 2027 तक इकाना इंटरनेशनल स्टेडियम में 'एक्सप्रेसवे प्रदेश, विजन 2047: भविष्य की संरचना' थीम पर कार्यक्रम का आयोजन।",
+    bgColor: "#F0F7FF",
+    accentColor: "#2563EB",
+  },
+  {
+    id: 13,
+    num: "13",
+    img: new1_3Img,
+    publication: "Special Feature Broadsheet",
+    edition: "Festival Special Edition",
+    headline: "Lucknow Architects Association Unveils LAF 3.0 Festival Layout",
+    tag: "Grand Launch",
+    quote: "Three-day festival on Expressway Pradesh, Vision 2047: Designing the Future to be held from 22-24 January 2027 at Ekana International Stadium.",
+    bgColor: "#FFFAF0",
+    accentColor: "#D97706",
+  },
+  {
+    id: 14,
+    num: "14",
+    img: new1_4Img,
+    publication: "Architecture & Design Desk",
+    edition: "Curtain Raiser Bulletin",
+    headline: "LAF 3.0 आयोजन स्थल व वेबसाइट अनावरण",
+    tag: "Curtain Raiser",
+    quote: "आर्किटेक्चर, डिजाइन व निर्माण उद्योग के विशेषज्ञों ने आगामी तीन दिवसीय वास्तुकला महोत्सव की रूपरेखा पर विचार साझा किए।",
+    bgColor: "#F2FDFB",
+    accentColor: "#059669",
+  },
+  {
+    id: 15,
+    num: "15",
+    img: new1_5Img,
+    publication: "Press Conference Bulletin",
+    edition: "Executive Media Release",
+    headline: "LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण",
+    tag: "Curtain Raiser",
+    quote: "लखनऊ आर्किटेक्ट्स एसोसिएशन के भव्य कर्टेन रेजर कार्यक्रम में प्रमुख वास्तुविदों व विशेषज्ञों ने भाग लिया।",
+    bgColor: "#FAF3FD",
+    accentColor: "#9333EA",
+  },
+  {
+    id: 16,
+    num: "16",
+    img: new1_6Img,
+    publication: "Garg Times",
+    edition: "Lucknow Edition",
+    headline: "लखनऊ आर्किटेक्चर फेस्टिवल LAF 3.0 की घोषणा, 22 जनवरी से इकाना स्टेडियम में होगा आयोजन",
+    tag: "City Broadcaster",
+    quote: "फेस्टिवल में बिल्ड एक्सपो, तकनीकी सत्र, विशेषज्ञ व्याख्यान, कार्यशालाएं, डिजाइन प्रतियोगिता और हेरिटेज वॉक प्रमुख आकर्षण होंगे।",
+    bgColor: "#FFF5EC",
+    accentColor: "#EA580C",
+  },
+  {
+    id: 17,
+    num: "17",
+    img: new1_7Img,
+    publication: "Media Coverage",
+    edition: "Lucknow Bureau",
+    headline: "आर्किटेक्चर फेस्टिवल से विरासत को मिलेगा मंच",
+    tag: "Heritage & Future",
+    quote: "लखनऊ आर्किटेक्ट्स एसोसिएशन के अध्यक्ष आर्किटेक्ट रेपूंजय पटेल ने जानकारी दी कि महोत्सव विरासत और आधुनिक तकनीक के बीच संतुलन स्थापित करेगा।",
+    bgColor: "#FDF0F5",
+    accentColor: "#DB2777",
+  },
+  {
+    id: 18,
+    num: "18",
+    img: new1_8Img,
+    publication: "Pranam Hindustan",
+    edition: "Archana Trivedi Dispatch",
+    headline: "LAF 3.0 के आयोजन स्थल की रूपरेखा का अनावरण, आधिकारिक वेबसाइट लॉन्च",
+    tag: "Exclusive Coverage",
+    quote: "एक्सपो, सिम्पोजियम और कार्यशालाओं को एक साझा मंच पर प्रस्तुत करने वाला आयोजन प्रदेश की संस्कृति, सतत विकास और आर्थिक प्रगति को नई दिशा देगा।",
+    bgColor: "#F0FDF4",
+    accentColor: "#16A34A",
+  },
+  {
+    id: 19,
+    num: "19",
+    img: new1_9Img,
+    publication: "Lucknow News Bureau",
+    edition: "State Correspondent",
+    headline: "Lucknow Architects Association Unveils LAF 3.0 Festival Layout",
+    tag: "Statewide Press",
+    quote: "LAA President Ar. Repunjay Patel emphasised that the festival aims to encourage meaningful dialogue and exchange of innovative ideas.",
+    bgColor: "#FFF9E6",
+    accentColor: "#CA8A04",
+  },
+  {
+    id: 20,
+    num: "20",
+    img: new1_10Img,
+    publication: "Dainik Darpan Rajmarg",
+    edition: "Lucknow Special",
+    headline: "लखनऊ आर्किटेक्चर फेस्टिवल की रूपरेखा का अनावरण, वेबसाइट लॉन्च",
+    tag: "Special Report",
+    quote: "22 से 24 जनवरी तक इकाना स्टेडियम में होगा एलएएफ 3.0 का आयोजन; तकनीकी सत्र, लाइव वर्कशॉप और प्रदर्शनी भ्रमण होंगे मुख्य आकर्षण।",
+    bgColor: "#F5F0FF",
+    accentColor: "#7C3AED",
+  },
+
   {
     id: 1,
     num: "01",
@@ -184,6 +317,7 @@ const newsArticles = [
     bgColor: "#F5F0FF",
     accentColor: "#7C3AED",
   },
+  
 ];
 
 export default function LafInMediaSection() {
@@ -328,9 +462,9 @@ export default function LafInMediaSection() {
           <div className="flex items-center gap-3 mt-2 sm:mt-0">
             {/* Active Counter Badge */}
             <div className="font-mono text-xs sm:text-sm font-bold tracking-widest text-neutral-700 bg-white border border-neutral-300 px-3 py-1.5 rounded-xl shadow-2xs">
-              <span className="text-[#D8232A]">{newsArticles[currentIndex].num}</span>
+              <span className="text-[#D8232A]">{newsArticles[currentIndex]?.num || "01"}</span>
               <span className="text-neutral-400 mx-1">/</span>
-              <span>10</span>
+              <span>{String(newsArticles.length).padStart(2, "0")}</span>
             </div>
 
             {/* Prev Button */}
@@ -407,7 +541,7 @@ export default function LafInMediaSection() {
         </div>
 
         {/* ================= PAGINATION PILLS INDICATOR ================= */}
-        <div className="mt-4 flex items-center justify-center gap-2">
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-2 max-w-full px-2">
           {newsArticles.map((art, idx) => (
             <button
               key={art.id}

@@ -44,7 +44,7 @@ import sportsSandeep from "../../assets/LAF/Sports Committee/Ar. Sandeep Negi.we
 import hospVaibhav from "../../assets/LAF/Hospitality & Welfare Committee/Ar. VAIBHAV GOEL.webp";
 import hospAviral from "../../assets/LAF/Hospitality & Welfare Committee/av-2.webp";
 import cultShubhra from "../../assets/LAF/Cultural & Exhibition Committee/Ar. Shubhra Mittal.webp";
-import cultRohit from "../../assets/LAF/Cultural & Exhibition Committee/Ar. Rohit Parmar.webp";
+import cultRohit from "../../assets/LAF/Cultural & Exhibition Committee/rohit-parm.webp";
 
 import eventAvinash from "../../assets/LAF/Event Management Committee/Ar. AVINASH GHAI.webp";
 import eventPragya from "../../assets/LAF/Event Management Committee/Ar. Pragya Singh.webp";

@@ -10,6 +10,7 @@ import iiidLogo from "../../assets/images/suplogo3.webp";
 import yacaLogo from "../../assets/images/suplogo7.webp";
 import fsaiLogo from "../../assets/images/suplogo5.webp";
 import itpiLogo from "../../assets/images/suplogo6.webp";
+import uppwdaaLogo from "../../assets/images/sublogo8.webp";
 
 // LAF Logo
 import lafLogo from "../../assets/images/logo-transparent.webp";
@@ -22,6 +23,7 @@ import iiidPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/Ar. Aviral Agr
 import yacaPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/Ar. Vishal Mathur (Yaka).webp";
 import fsaiPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/dilip dutt.webp";
 import itpiPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/Tpr. Anup Kumar Srivastava.webp";
+import uppwdaaPerson from "../../assets/LAF/SUPPORTING ORGANIZATIONS/surabh.png";
 
 const row1Organizations = [
   {
@@ -99,6 +101,16 @@ const row2Organizations = [
     fullName: "Mr. Puneet Jiswal",
     role: "Fire & Security Association of India",
   },
+  {
+    id: "08",
+    badge: "UPPWDAA",
+    title: "UP PWD ARCHITECTS ASSOCIATION",
+    logo: uppwdaaLogo,
+    personImg: uppwdaaPerson,
+    person: "Ar. Saurabh Yadav",
+    fullName: "Ar. Saurabh Yadav",
+    role: "President of UPPWDAA",
+  },
 ];
 
 const organizations = [...row1Organizations, ...row2Organizations];
@@ -166,33 +178,18 @@ export default function SupportingOrganizationsSection() {
         </div>
 
         {/* =====================================================
-            COMBINED ITEMS GRID (2 ROWS: 4 IN ROW 1, 3 IN ROW 2)
+            COMBINED ITEMS GRID (8 ITEMS - 2 ROWS OF 4)
         ====================================================== */}
         <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-40px" }}
-          className="space-y-4 sm:space-y-5 lg:space-y-6"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6"
         >
-          {/* Row 1: 4 Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
-            {row1Organizations.map((item) => (
-              <OrgCard key={item.id} item={item} />
-            ))}
-          </div>
-
-          {/* Row 2: 3 Cards Centered */}
-          <div className="flex flex-wrap justify-center gap-4 sm:gap-5 lg:gap-6">
-            {row2Organizations.map((item) => (
-              <div
-                key={item.id}
-                className="w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(25%-1.125rem)] flex flex-col"
-              >
-                <OrgCard item={item} />
-              </div>
-            ))}
-          </div>
+          {organizations.map((item) => (
+            <OrgCard key={item.id} item={item} />
+          ))}
         </motion.div>
 
         {/* =====================================================

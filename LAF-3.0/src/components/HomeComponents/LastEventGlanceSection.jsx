@@ -89,6 +89,10 @@ import eventBack10 from "../../assets/images/Events/LAF-3-event/laf10.webp";
 import eventBack11 from "../../assets/images/Events/LAF-3-event/laf11.webp";
 import eventBack12 from "../../assets/images/LAFevent13.webp"; // Exhibition Entry Arch & Welcome Lounge
 
+// PDF Imports for Downloads Ribbon
+import lafPdf from "../../assets/lafpdf/laf-(1).pdf";
+import layoutPdf from "../../assets/lafpdf/layout.pdf";
+
 /* =========================================================
    STRUCTURED EVENT CARD PAIRS (12 CARDS = 24 PHOTOGRAPHS)
 ========================================================= */
@@ -480,22 +484,25 @@ export default function LastEventGlanceSection() {
             {
               title: "DOWNLOAD EVENT BROCHURE",
               subtitle: "Conclave Guide & Official Schedule",
-              file: "#brochure",
-              badge: "PDF • 4.2 MB",
+              file: lafPdf,
+              downloadName: "LAF3.0-Event-Brochure.pdf",
+              badge: "PDF • 17.5 MB",
               theme: "red",
             },
             {
               title: "DOWNLOAD PARTICIPATION FORM",
               subtitle: "Delegate & Exhibitor Entry Form",
-              file: "#participation",
-              badge: "PDF • 1.8 MB",
+              file: lafPdf,
+              downloadName: "LAF3.0-Participation-Form.pdf",
+              badge: "PDF • 17.5 MB",
               theme: "black",
             },
             {
               title: "DOWNLOAD LAYOUT",
               subtitle: "Exhibition Floorplan & Stalls Map",
-              file: "#layout",
-              badge: "PDF • 3.5 MB",
+              file: layoutPdf,
+              downloadName: "LAF3.0-Layout-Plan.pdf",
+              badge: "PDF • 4.2 MB",
               theme: "red",
             },
           ].map((item) => {
@@ -505,6 +512,9 @@ export default function LastEventGlanceSection() {
               <a
                 key={item.title}
                 href={item.file}
+                download={item.downloadName}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`group relative flex items-center justify-between p-4 sm:p-5 rounded-2xl border shadow-md hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 overflow-hidden ${
                   isRed 
                     ? "bg-[#D8232A] border-[#D8232A] hover:bg-[#BF1E24]" 

@@ -65,13 +65,15 @@ export const corporateCommitteeMembers = [
 ];
 
 export const officeBearersMembers = [
-  { id: "ob-1", name: "Ar. Prashant Pal Singh", role: "IMMEDIATE PAST PRESIDENT", image: obPrashant },
   { id: "ob-2", name: "Ar. Repunjay Patel", role: "PRESIDENT", image: obRepunjay },
   { id: "ob-3", name: "Ar. Avinash Ghai", role: "VICE PRESIDENT", image: obAvinash },
   { id: "ob-4", name: "Ar. Ashutosh Verma", role: "GENERAL SECRETARY", image: obAshutosh },
   { id: "ob-5", name: "Ar. Pushpendra Kumar", role: "JOINT SECRETARY", image: obPushpendra },
   { id: "ob-6", name: "Ar. Rahul Jadon", role: "JOINT SECRETARY", image: obRahul },
-  { id: "ob-7", name: "Ar. Naveen Singh", role: "TREASURER", image: obNaveen },
+  { id: "ob-7", name: "Ar. Naveen Singh", role: "TREASURER", image: obNaveen }, 
+   { id: "ob-1", name: "Ar. Prashant Pal Singh", role: "IMMEDIATE PAST PRESIDENT", image: obPrashant },
+
+
 ];
 
 export const executiveCommitteeMembers = [
@@ -201,7 +203,7 @@ export function CorporateCommitteePage({ isEmbedded = true }) {
                   <img
                     src={member.image}
                     alt={member.name}
-                    className="w-full h-[84%] object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-[95%] object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                 </div>
@@ -242,7 +244,7 @@ export function CorporateCommitteePage({ isEmbedded = true }) {
                   <img
                     src={member.image}
                     alt={member.name}
-                    className="w-full h-[84%] object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-[90%] object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                 </div>
