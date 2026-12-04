@@ -1,7 +1,7 @@
 import React, { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Home from '../pages/Home';
-import NotFound from '../pages/Notfound';
+// import NotFound from '../pages/Notfound';
 
 
 // Route-level Code Splitting for secondary pages
@@ -52,7 +52,7 @@ const AppRoutes = () => {
         <Route path="/opportunities" element={<OpportunitiesPage />} />
         <Route path="/bouquet-of-opportunities" element={<OpportunitiesPage />} />
         {/* <Route path="/register" element={<RegistrationPage />} /> */}
-        <Route path="*" element={<NotFound/>} />
+        {/* <Route path="*" element={<NotFound/>} /> */}
       </Routes>
     </Suspense>
   );

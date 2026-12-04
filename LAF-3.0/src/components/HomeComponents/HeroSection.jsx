@@ -4,7 +4,7 @@ import heroBgImage from '../../assets/images/hero-page_img.webp';
 
 const HeroSection = () => {
   return (
-    <Link to="/register" className="block w-full select-none group">
+    <Link to="/" className="block w-full select-none group">
       <section className="relative w-full overflow-hidden bg-[#F7F4EE] cursor-pointer flex items-center justify-center">
         <img
           src={heroBgImage}

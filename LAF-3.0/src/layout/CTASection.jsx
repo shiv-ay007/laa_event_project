@@ -2,11 +2,11 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
-  ArrowUpRight,
+  // ArrowUpRight,
   CalendarDays,
   MapPin,
   Sparkles,
-  UsersRound,
+  // UsersRound,
 } from "lucide-react";
 
 import highlightBg from "../assets/images/h-bg.webp";
@@ -68,14 +68,14 @@ const CTASection = () => {
         </motion.p>
 
         {/* Primary CTA Button - Changed to Red Theme */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="relative mt-7 sm:mt-8"
         >
-          {/* Decorative Sparkle Rays - Changed to Red */}
+          
           <div className="absolute -top-3.5 -right-3 text-[#D8232A] pointer-events-none select-none flex gap-1">
             <span className="block w-0.5 h-2.5 rounded-full bg-[#D8232A] -rotate-45 translate-y-1" />
             <span className="block w-0.5 h-3.5 rounded-full bg-[#D8232A] rotate-6 -translate-y-0.5" />
@@ -84,7 +84,6 @@ const CTASection = () => {
 
           <Link
             to="/register"
-            // 🚀 Button Theme Changed: Solid Red background instead of gradient
             className="group relative inline-flex items-center gap-3 px-7 sm:px-9 py-3.5 sm:py-4 text-xs sm:text-sm font-bold uppercase tracking-wider text-white rounded-full bg-[#D8232A] shadow-[0_8px_30px_rgba(216,35,42,0.3)] hover:bg-[#b91c1c] hover:shadow-[0_12px_40px_rgba(216,35,42,0.5)] hover:scale-105 active:scale-95 transition-all duration-300 overflow-hidden"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
@@ -95,7 +94,7 @@ const CTASection = () => {
             <span>REGISTER FOR LAF 3.0</span>
             <ArrowUpRight className="w-4 h-4 text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </Link>
-        </motion.div>
+        </motion.div> */}
 
         {/* High-Contrast Info Bar - Icons and backgrounds changed to Red */}
         <motion.div

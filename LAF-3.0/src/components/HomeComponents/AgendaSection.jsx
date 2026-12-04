@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "react-router-dom"; 
+// import { NavLink } from "react-router-dom"; 
 import { motion } from "framer-motion";
 import { Clock3, MapPin, Download } from "lucide-react";
 import LAFLogo from "../../assets/images/logo.webp";
@@ -178,6 +178,7 @@ const AgendaSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6"
+          // className="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6"
         >
           {/* 1. EVENT BROCHURE (Download) */}
           <a
@@ -203,7 +204,7 @@ const AgendaSection = () => {
           </a>
 
           {/* 2. REGISTRATION BUTTON */}
-          <NavLink
+          {/* <NavLink
             to="/register"
             className="group relative flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-[#D8232A] hover:bg-[#b91c1c] border border-red-500/40 shadow-sm hover:shadow-md hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 overflow-hidden"
           >
@@ -225,7 +226,7 @@ const AgendaSection = () => {
                 Click Here
               </span>
             </div>
-          </NavLink>
+          </NavLink> */}
 
           {/* 3. LAYOUT (Download) - FIXED */}
           <a
